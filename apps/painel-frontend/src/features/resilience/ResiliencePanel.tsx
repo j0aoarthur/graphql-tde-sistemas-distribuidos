@@ -122,10 +122,10 @@ export function ResiliencePanel({ circuitBreakerState, token, demo, onRefresh, l
 
   const getStatusColor = (state: string) => {
     switch (state) {
-      case 'CLOSED': return { bg: 'rgba(34, 197, 94, 0.15)', text: '#22c55e', border: '#22c55e', label: 'FECHADO (NORMAL)' };
-      case 'OPEN': return { bg: 'rgba(239, 68, 68, 0.15)', text: '#ef4444', border: '#ef4444', label: 'ABERTO (FAIL-FAST ATIVO)' };
-      case 'HALF_OPEN': return { bg: 'rgba(234, 179, 8, 0.15)', text: '#eab308', border: '#eab308', label: 'MEIO-ABERTO (SONDANDO)' };
-      default: return { bg: 'rgba(148, 163, 184, 0.15)', text: '#94a3b8', border: '#94a3b8', label: state };
+      case 'CLOSED': return { bg: 'var(--ux-ok-bg)', text: 'var(--ux-ok)', border: 'var(--ux-ok)', label: 'FECHADO (NORMAL)' };
+      case 'OPEN': return { bg: 'var(--ux-bad-bg)', text: 'var(--ux-bad)', border: 'var(--ux-bad)', label: 'ABERTO (FAIL-FAST ATIVO)' };
+      case 'HALF_OPEN': return { bg: 'var(--ux-warn-bg)', text: 'var(--ux-warn)', border: 'var(--ux-warn)', label: 'MEIO-ABERTO (SONDANDO)' };
+      default: return { bg: 'var(--ux-surface-3)', text: 'var(--ux-text-2)', border: 'var(--ux-line-strong)', label: state };
     }
   };
 

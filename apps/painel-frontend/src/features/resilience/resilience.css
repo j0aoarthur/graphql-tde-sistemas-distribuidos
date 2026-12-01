@@ -9,7 +9,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid var(--border, rgba(255, 255, 255, 0.08));
+  border-bottom: 1px solid var(--ux-line);
   padding-bottom: 0.75rem;
 }
 
@@ -23,17 +23,17 @@
   font-size: 1.15rem;
   font-weight: 600;
   margin: 0;
-  color: var(--text-primary, #f8fafc);
+  color: var(--ux-text);
 }
 
 .resilience-sub {
   font-size: 0.85rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
   margin: 0.2rem 0 0;
 }
 
 .resilience-title-icon {
-  color: var(--accent, #38bdf8);
+  color: var(--ux-info);
 }
 
 .resilience-grid {
@@ -60,12 +60,12 @@
   font-size: 1.05rem;
   font-weight: 600;
   margin: 0;
-  color: var(--text-primary, #f8fafc);
+  color: var(--ux-text);
 }
 
 .resilience-card-desc {
   font-size: 0.85rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
   margin: 0;
   line-height: 1.4;
 }
@@ -96,8 +96,8 @@
 }
 
 .metric-box {
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.03));
-  border: 1px solid var(--border, rgba(255, 255, 255, 0.06));
+  background: var(--ux-surface-2);
+  border: 1px solid var(--ux-line);
   padding: 0.5rem;
   border-radius: 6px;
   display: flex;
@@ -107,22 +107,22 @@
 
 .metric-box span {
   font-size: 0.7rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
   text-transform: uppercase;
 }
 
 .metric-box strong {
   font-size: 0.85rem;
-  color: var(--text-primary, #f8fafc);
+  color: var(--ux-text);
 }
 
 .resilience-explanation {
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.02));
-  border-left: 3px solid var(--accent, #38bdf8);
+  background: var(--ux-surface-2);
+  border-left: 3px solid var(--ux-info);
   padding: 0.65rem 0.85rem;
   border-radius: 0 6px 6px 0;
   font-size: 0.82rem;
-  color: var(--text-secondary, #cbd5e1);
+  color: var(--ux-text-2);
 }
 
 .explanation-line {
@@ -133,11 +133,14 @@
 
 .resilience-action-note {
   font-size: 0.78rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
 }
 
 .resilience-action-note code {
-  background: rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
+  background: var(--ux-surface-3);
+  color: var(--ux-text);
+  border: 1px solid var(--ux-line);
   padding: 0.15rem 0.35rem;
   border-radius: 4px;
   font-family: monospace;
@@ -147,8 +150,8 @@
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  background: rgba(56, 189, 248, 0.15);
-  color: #38bdf8;
+  background: var(--ux-info-bg);
+  color: var(--ux-info);
   padding: 0.2rem 0.55rem;
   border-radius: 9999px;
   font-size: 0.72rem;
@@ -171,15 +174,15 @@
 
 .burst-select-group label {
   font-size: 0.75rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
 }
 
 .burst-select-group select {
   padding: 0.5rem 0.75rem;
   border-radius: 6px;
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.05));
-  border: 1px solid var(--border, rgba(255, 255, 255, 0.1));
-  color: var(--text-primary, #f8fafc);
+  background: var(--ux-surface-2);
+  border: 1px solid var(--ux-line);
+  color: var(--ux-text);
   font-size: 0.85rem;
 }
 
@@ -188,8 +191,8 @@
 }
 
 .burst-results-box {
-  background: rgba(16, 185, 129, 0.05);
-  border: 1px solid rgba(16, 185, 129, 0.2);
+  background: var(--ux-ok-bg);
+  border: 1px solid var(--ux-line);
   border-radius: 6px;
   padding: 0.75rem;
   display: flex;
@@ -203,14 +206,15 @@
   align-items: center;
   gap: 0.4rem;
   font-size: 0.85rem;
-  color: var(--text-primary, #f8fafc);
+  color: var(--ux-text);
 }
 
 .burst-stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 0.5rem;
-  background: rgba(0, 0, 0, 0.15);
+  background: var(--ux-surface);
+  border: 1px solid var(--ux-line);
   padding: 0.5rem;
   border-radius: 4px;
 }
@@ -224,7 +228,7 @@
 
 .burst-stats-grid span {
   font-size: 0.7rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
 }
 
 .burst-stats-grid strong {
@@ -233,14 +237,14 @@
 
 .burst-conclusion {
   font-size: 0.78rem;
-  color: #34d399;
+  color: var(--ux-ok);
   margin: 0;
   line-height: 1.35;
 }
 
-.text-success { color: #22c55e; }
-.text-info { color: #38bdf8; }
-.text-danger { color: #ef4444; }
+.text-success { color: var(--ux-ok); }
+.text-info { color: var(--ux-info); }
+.text-danger { color: var(--ux-bad); }
 
 .resilience-audit-card {
   padding: 1.25rem;
@@ -260,13 +264,13 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: var(--text-primary, #f8fafc);
+  color: var(--ux-text);
   font-size: 0.95rem;
 }
 
 .audit-tag {
-  background: rgba(168, 85, 247, 0.15);
-  color: #c084fc;
+  background: #f1e8fb;
+  color: #5b2a8a;
   padding: 0.2rem 0.55rem;
   border-radius: 9999px;
   font-size: 0.7rem;
@@ -275,7 +279,7 @@
 
 .audit-desc {
   font-size: 0.85rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
   margin: 0;
   line-height: 1.4;
 }
@@ -284,8 +288,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.03));
-  border: 1px solid var(--border, rgba(255, 255, 255, 0.08));
+  background: var(--ux-surface-2);
+  border: 1px solid var(--ux-line);
   padding: 0.65rem 0.85rem;
   border-radius: 6px;
   gap: 1rem;
@@ -300,14 +304,14 @@
 
 .trace-label {
   font-size: 0.78rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
   white-space: nowrap;
 }
 
 .trace-value code {
   font-family: monospace;
   font-size: 0.85rem;
-  color: #38bdf8;
+  color: var(--ux-info);
   word-break: break-all;
 }
 
@@ -325,15 +329,16 @@
   flex-direction: column;
   gap: 0.35rem;
   font-size: 0.78rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--ux-text-2);
 }
 
 .audit-command-hint pre {
   margin: 0;
-  background: rgba(0, 0, 0, 0.3);
+  background: var(--ux-surface-3);
+  border: 1px solid var(--ux-line);
   padding: 0.5rem 0.75rem;
   border-radius: 4px;
-  color: #e2e8f0;
+  color: var(--ux-text);
   font-family: monospace;
   font-size: 0.82rem;
   overflow-x: auto;
@@ -342,4 +347,10 @@
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(-3px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tag de auditoria (roxo): versao propria para o tema escuro */
+:root[data-theme=dark] .audit-tag {
+  background: rgba(168, 85, 247, 0.18);
+  color: #d8b4fe;
 }

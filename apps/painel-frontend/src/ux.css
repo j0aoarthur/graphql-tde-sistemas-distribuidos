@@ -200,3 +200,11 @@ select.priority-select[data-level="5"]{background:var(--lv5-bg);color:var(--lv5)
 .fleet-hero-numbers{border-top:1px solid var(--ux-line)}
 .fleet-hero-numbers strong{color:var(--ux-text)}
 .fleet-hero-numbers span{color:var(--ux-text-2)}
+
+/* Mapa operacional (desktop): a altura do workspace e fixa. Sem isso a linha do grid cresce com o
+   conteudo do painel lateral, o mapa estica (ex.: 686px -> 3568px) e o centro da cidade sai da tela. */
+@media(min-width:801px){
+  .geographic-workspace{flex:none;height:calc(100dvh - 240px);min-height:540px;grid-template-rows:minmax(0,1fr)}
+  .geographic-workspace .operational-map,.geographic-workspace .operational-sidebar{min-height:0;height:100%}
+  .geographic-workspace .operational-sidebar{overflow:auto}
+}
